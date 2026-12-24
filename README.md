@@ -27,12 +27,32 @@ Jujur saja: metode ini tidak menjanjikan tulisanmu lolos detektor AI, dan memang
 
 ## Cara pasang
 
-Skill ini berbentuk folder berisi `SKILL.md` dan referensi Markdown. Tidak ada kode yang dijalankan dan tidak ada dependensi.
+Skill ini berbentuk folder berisi `SKILL.md` dan referensi Markdown. Tidak ada kode yang dijalankan dan tidak ada dependensi. Pilih satu dari tiga cara berikut.
 
-Untuk agent yang mendukung Agent Skills, salin folder ini ke folder skills agent kamu, misalnya:
+### Cara 1, satu perintah teks, paling mudah
+
+Kalau komputermu sudah punya Node.js dan agent yang mendukung skill, jalankan satu perintah ini di terminal:
 
 ```bash
-git clone <url-repo-ini> tulisan-tanpa-slop
+npx skills add frizalx-ux/tulisan-tanpa-slop
+```
+
+Perintah itu mengambil skill ini dari GitHub dan memasangnya ke agent kamu. Ikuti pilihan yang muncul di layar sampai selesai. Setelah itu agent bisa memakai skill tulisan-tanpa-slop.
+
+### Cara 2, tanpa terminal, minta agent kamu yang memasang
+
+Kalau kamu tidak mau membuka terminal, cukup tulis kalimat ini ke agent kamu, misalnya Muse, Codex, atau agent sejenis yang bisa memasang skill dari GitHub:
+
+> Tolong install skill frizalx-ux/tulisan-tanpa-slop dari GitHub.
+
+Agent akan mengambil dan memasang skill ini untukmu. Setelah agent bilang selesai, lanjut ke bagian Cara pakai di bawah.
+
+### Cara 3, manual, sebagai cadangan
+
+Kalau dua cara di atas tidak bisa dipakai, salin folder repo ini ke folder skills agent kamu, misalnya:
+
+```bash
+git clone https://github.com/frizalx-ux/tulisan-tanpa-slop.git
 cp -r tulisan-tanpa-slop ~/.claude/skills/
 ```
 
