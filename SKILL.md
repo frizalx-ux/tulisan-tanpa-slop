@@ -59,3 +59,7 @@ When editing existing text:
 ## Credit
 
 Edit patterns here were written in our own words after testing blader/humanizer (MIT license, github.com/blader/humanizer), which builds on the Wikipedia guide "Signs of AI writing" maintained by WikiProject AI Cleanup. Two upstream rules were rejected on purpose: conditional dash use, and adding facts from editor memory.
+
+## Bahasa konten santai (fx, 2026-12-25)
+
+Bahasa reel dan Threads harus kayak ngobrol sehari-hari, bukan bahasa baku tulisan resmi. Kalimat pendek, kata sehari-hari: kok, cuma, aja, nggak, diam-diam, nangkring, lho. Hindari kata baku kayak menggunakan, merupakan, terdapat, lakukan pengecekan, apabila, sehingga, dengan demikian. Contoh: "Siang kok 20%?" bukan "Siang tinggal 20 persen"; "Coba cek Pengaturan > Baterai" bukan "Lakukan pengecekan pada menu Baterai". Berlaku untuk script, teks layar, subtitle, caption, post Threads, seed, dan cold reply. Script yang bunyinya kayak laporan resmi gagal QC, tulis ulang sebelum render atau publish.
